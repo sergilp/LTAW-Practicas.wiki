@@ -6,10 +6,18 @@
 - [Licencia](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/_edit#licencia)
 # Documentación técnica
 # Manual de usuario
+
 ## Puesta en marcha
 1. Descargar P1 de mi [repositorio](https://github.com/sergilp/LTAW-Practicas).
 2. Asegurarse de tener instalado en su dispositivo tanto [Virtual Studio Code](https://code.visualstudio.com/), como [Node.js](https://nodejs.org/en).
 3. Una vez todo en orden, debe abrir la capeta descargada en Virtual Studio Code. Una vez dentro abrir una terminal:
-> 
+> ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P1/wiki/Terminal.png)
+4. Una vez abierta ingresamos el siguiente comando:
+> ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P1/wiki/Ejecutar.png)
+5. Por último, abra su navegador e ingrese la siguiente dirección en la barra de búsqueda: _**http://localhost:8001/**_
+6. Ya puede disfrutar de la página web 😁.
+
+
+
 # Licencia
 ![](https://github.com/samuelb01/LTAW-Practicas/raw/7e7de380031548238547d718b5bd569b1f16648f/P0/wiki/licencia_CC-By-SA.png)
