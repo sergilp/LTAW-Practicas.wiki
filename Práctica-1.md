@@ -15,6 +15,18 @@ El objetivo de esta práctica fue desarrollar una aplicación web de una tienda 
 
 Contiene una página principal con 8 productos diferentes. El puerto en el que escuchará el servidor será el 8001. Además, en caso de solicitarse algún recurso no disponible, se genera una página html de error.
 
+
+## Back-end
+- Importe de módulos empleados:
+
+```javascript
+//-- Importar módulos
+const http = require('http');   //-- Módulo para crear servidores HTTP
+const fs = require('fs');       //-- Módulo para leer los archivos
+const path = require('path');   //-- Módulo para rutas de archivos
+```
+
+
 # Manual de usuario
 
 ## Puesta en marcha
