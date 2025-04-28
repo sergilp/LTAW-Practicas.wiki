@@ -24,7 +24,15 @@ Contiene una página principal con 8 productos diferentes. El puerto en el que e
 const http = require('http');   //-- Módulo para crear servidores HTTP
 const fs = require('fs');       //-- Módulo para leer los archivos
 const path = require('path');   //-- Módulo para rutas de archivos
-```
+``` 
+
+- Puerto a declarar, en el que escucha el servidor:
+
+```javascript
+//-- Puerto a utilizar 
+const PORT = 8001;
+
+``` 
 
 
 # Manual de usuario
