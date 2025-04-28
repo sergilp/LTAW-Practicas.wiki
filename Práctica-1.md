@@ -9,6 +9,12 @@
 # Documentación técnica
 
 ## Introducción 
+El objetivo de esta práctica fue desarrollar una aplicación web de una tienda básica, que integre dos partes:
+  - Servidor: back-end.
+  - Cliente: front-end.
+
+Contiene una página principal con 8 productos diferentes. El puerto en el que escuchará el servidor será el 8001. Además, en caso de solicitarse algún recurso no disponible, se genera una página html de error.
+
 # Manual de usuario
 
 ## Puesta en marcha
