@@ -52,7 +52,7 @@ function leerFichero(fichero, callback) {
 }
 ```
 
-- Se define la constante servidor, que se encarga de gestionar las solicitudes. Dependiendo del recurso solicitado, se establece el Content-Type y se envía el recurso correspondiente, utilizando condicionales para realizar esta determinación.
+- Se define la constante servidor, que se encarga de gestionar las solicitudes. Dependiendo del recurso solicitado, se establece el Content-Type y se envía el recurso correspondiente, utilizando condicionales para realizar esta determinación:
 
 ```javascript
 const server = http.createServer((req, res) => {
@@ -116,6 +116,12 @@ const server = http.createServer((req, res) => {
     }
 });
 ```
+- El puerto se configura e inicia de la siguiente manera:
+```javascript
+server.listen(PORT, () => {
+    console.log('Escuchando en el puerto: ' + PORT);
+});
+``` 
 
 ## Front-end
 
