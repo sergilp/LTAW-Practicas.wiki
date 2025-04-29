@@ -6,7 +6,7 @@
   - [Back-end](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#back-end)
   - [Front-end](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#front-end)
   - [Mejoras implementadas](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#mejoras-implementadas)
-- [Manual de usuario](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/_edit#manual-de-usuario)
+- [Manual de usuario](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#manual-de-usuario)
   * [Puesta en marcha](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#puesta-en-marcha)
 - [Licencia](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/_edit#licencia)
 # Documentación técnica
