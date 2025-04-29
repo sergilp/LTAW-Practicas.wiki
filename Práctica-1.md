@@ -127,6 +127,15 @@ server.listen(PORT, () => {
 ## Front-end
 
 ## Mejoras implementadas
+  - Se han añadido un total de 8 productos.
+  - Es posible volver a la página principal de la tienda desde la página de error.
+  - En la página principal de la tienda, al pasar el cursor por encima de cada producto y de cada botón de comprar, estos tienen una pequeña animación en el que se elevan. Además, en los botones de comprar se produce un ligero sombreado.
+  - En la página de cada producto, se ha redactado un breve descripción personalizada de cada uno.
+  - Dentro de cada producto se ha habilitado un desplegable en el que el cliente puede elegir entre 4 estilos diferentes, el color que más le guste dependiendo de sus intereses.
+  - Para una mejor organización de todos los archivos que se emplean, estos se han clasificado en diferentes carpetas:
+    - _Images_ para las imágenes.
+    - _Pages_ para las distintas páginas html.
+    - _Style_ para las páginas que dan estilo css.
 
 # Manual de usuario
 
