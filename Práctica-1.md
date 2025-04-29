@@ -125,6 +125,8 @@ server.listen(PORT, () => {
 ``` 
 
 ## Front-end
+  - En el archivo _tienda.html_ se encuentra la página principal de la tienda.
+  - Pulsando en cada botón de _Comprar_ de cada producto, se te redigirá a la página individual de cada uno
 
 ## Mejoras implementadas
   - Se han añadido un total de 8 productos.
