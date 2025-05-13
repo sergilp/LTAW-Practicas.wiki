@@ -50,7 +50,7 @@ Se pide realizar una aplicación Web de Chat, en el que múltiples usuarios pued
 │   ├── chat.html          # Página principal del chat
 │   ├── client.js          # Lógica de cliente con Socket.IO
 │   ├── sound.mp3          # Sonido de notificación de mensaje nuevo
-|   └── style.css          # Estilos tematizados en criptomonedas
+|   └── chat.css          # Estilos tematizados en criptomonedas
 ```
 
 # Mejoras implementadas
