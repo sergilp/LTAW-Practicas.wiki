@@ -17,8 +17,16 @@
 
 # Introducción
 
-Se pide realizar una aplicación Web de Chat, en el que múltiples usuarios puedan hablar entre sí a través del Navegador. La aplicación consiste en un programa servidor hecho en _nodejs_, al que se conectan los clientes desde los navegadores. 
+Se pide realizar convertir el servidor de Chat de la práctica 3 en una aplición Electron nativa. Debe tener una interfaz gráfica que muestre la siguiente información:
 
+  - Versión de node.
+  - Versión de Electron.
+  - Versión de Chrome.
+  - URL a la que se deben conectar los clientes para chatear.
+  - Mostrar los mensajes que llegan al servidor, del resto de usuarios.
+  - Botón de pruebas para enviar un mensaje a todos los clientes conectados.
+
+Además, la URL a la que se. conectan los clientes deberá obtener la dirección IP de la máquina en la que se está ejecutando.
 # Documentación técnica
 
 ## Tecnologías utilizadas
@@ -74,7 +82,7 @@ Se pide realizar una aplicación Web de Chat, en el que múltiples usuarios pued
 6. Se nos abrirá el panel de administración. Debemos pegar la URL que nos indica en nuestro navegador. En el recuadro verde deberá ir **TU IP** propia
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/URL.png)
 6. Por último, abra su navegador e ingrese la siguiente dirección en la barra de búsqueda: _**http://localhost:8080/**_
-7. Ya puede disfrutar del chat en tiempo real 😁.
+7. Ya puede disfrutar de su aplicación de chat en tiempo real mediante Electron😁.
 
 # Licencia
 ![](https://github.com/samuelb01/LTAW-Practicas/raw/259a7060da11a324dcbf14109d294891369e5fb4/P1/wiki/licencia_CC-By-SA.png)
