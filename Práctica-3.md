@@ -72,7 +72,7 @@ A continuación se enumeran las mejoras que se han añadido respecto a la funcio
 1. Descargar P1 de mi [repositorio](https://github.com/sergilp/LTAW-Practicas).
 2. Asegurarse de tener instalado en su dispositivo tanto [Virtual Studio Code](https://code.visualstudio.com/), como [Node.js](https://nodejs.org/en).
 3. Una vez todo en orden abrir la practica en VSCode y seguidamente desplegar una terminal:
-> ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P3/public/wiki/Terminal.png)
+> ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P3/wiki/Terminal.png)
 4. Instalar las dependencias _express_ y _socket.io_ como indica la [Documentación técnica](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#documentaci%C3%B3n-t%C3%A9cnica)
 5. Una vez abierta ingresamos el siguiente comando:
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P3/wiki/Ejecutar.png)
