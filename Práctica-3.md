@@ -69,7 +69,7 @@ A continuación se enumeran las mejoras que se han añadido respecto a la funcio
 # Manual de usuario
 ## Puesta en marcha
 
-1. Descargar P1 de mi [repositorio](https://github.com/sergilp/LTAW-Practicas).
+1. Descargar P3 de mi [repositorio](https://github.com/sergilp/LTAW-Practicas).
 2. Asegurarse de tener instalado en su dispositivo tanto [Virtual Studio Code](https://code.visualstudio.com/), como [Node.js](https://nodejs.org/en).
 3. Una vez todo en orden abrir la practica en VSCode y seguidamente desplegar una terminal:
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P3/wiki/Terminal.png)
