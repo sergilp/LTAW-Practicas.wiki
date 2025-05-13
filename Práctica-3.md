@@ -21,3 +21,4 @@
 # Manual de usuario
 
 # Licencia
+![](https://github.com/samuelb01/LTAW-Practicas/raw/259a7060da11a324dcbf14109d294891369e5fb4/P1/wiki/licencia_CC-By-SA.png)
