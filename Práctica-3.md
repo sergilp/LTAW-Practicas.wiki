@@ -18,6 +18,42 @@ Se pide realizar una aplicación Web de Chat, en el que múltiples usuarios pued
 
 # Documentación técnica
 
+## Tecnologías utilizadas
+
+- **Node.js**: Entorno de ejecución para el servidor.
+- **Express**: Framework web para crear el servidor y servir archivos estáticos.  
+   - Para **instalartelo** en tu carpeta de trabajo (local): 
+
+  ```bash
+  npm install express
+  ```
+
+- **Socket.IO**: Biblioteca para comunicaciones en tiempo real.
+   - Para **instalartelo** en tu carpeta de trabajo (local): 
+   
+   ```bash
+   npm install socket.io
+   ```
+
+
+   Para instalartelo en tu carpeta de trabajo (local):
+
+- **HTML, CSS y JavaScript**: Para la interfaz del cliente.
+
+- **Estilo personalizado**: Diseño temático basado en el mundo de las criptomonedas.
+
+## Estructura del proyecto
+
+```csharp
+/P3-Chat-Web/
+├── server.js              # Lógica del servidor y WebSockets
+├── public/
+│   ├── chat.html          # Página principal del chat
+│   ├── client.js          # Lógica de cliente con Socket.IO
+│   ├── sound.mp3          # Sonido de notificación de mensaje nuevo
+|   └── style.css          # Estilos tematizados en criptomonedas
+```
+
 # Mejoras implementadas
 
 # Manual de usuario
