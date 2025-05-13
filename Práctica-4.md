@@ -10,7 +10,7 @@
 - [Documentación técnica](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#documentaci%C3%B3n-t%C3%A9cnica)
    * [Tecnologías utilizadas](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#tecnolog%C3%ADas-utilizadas)
    * [Estructura del proyecto](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#estructura-del-proyecto)
-- 
+- [Mejoras implementadas](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#mejoras-implementadas)
 - [Manual de usuario](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#manual-de-usuario)
    * [Puesta en marcha](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#puesta-en-marcha)
 - [Licencia](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#licencia)
