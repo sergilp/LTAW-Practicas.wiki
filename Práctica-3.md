@@ -74,6 +74,8 @@ A continuación se enumeran las mejoras que se han añadido respecto a la funcio
 3. Una vez todo en orden abrir la practica en VSCode y seguidamente desplegar una terminal:
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P3/public/wiki/Terminal.png)
 4. Instalar las dependencias _express_ y _socket.io_ como indica la [Documentación técnica](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#documentaci%C3%B3n-t%C3%A9cnica)
-5. Por último, abra su navegador e ingrese la siguiente dirección en la barra de búsqueda: _**http://localhost:8080/**_
+5. Una vez abierta ingresamos el siguiente comando:
+> ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P3/wiki/Ejecutar.png)
+6. Por último, abra su navegador e ingrese la siguiente dirección en la barra de búsqueda: _**http://localhost:8080/**_
 # Licencia
 ![](https://github.com/samuelb01/LTAW-Practicas/raw/259a7060da11a324dcbf14109d294891369e5fb4/P1/wiki/licencia_CC-By-SA.png)
