@@ -70,7 +70,7 @@ Se pide realizar una aplicación Web de Chat, en el que múltiples usuarios pued
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/Terminal.png)
 4. Instalar las dependencias _express_ y _socket.io_ como indica la [Documentación técnica](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#documentaci%C3%B3n-t%C3%A9cnica)
 5. Una vez abierta ingresamos el siguiente comando:
-> ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P3/wiki/Ejecutar.png)
+> ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/Ejecutar.png)
 6. Por último, abra su navegador e ingrese la siguiente dirección en la barra de búsqueda: _**http://localhost:8080/**_
 7. Ya puede disfrutar del chat en tiempo real 😁.
 
