@@ -6,7 +6,7 @@
 
 # Contenido
 
-- [Introducción](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#introducci%C3%B3n
+- [Introducción](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#introducci%C3%B3n)
 - [Documentación técnica](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#documentaci%C3%B3n-t%C3%A9cnica)
    * [Tecnologías utilizadas](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#tecnolog%C3%ADas-utilizadas)
    * [Estructura del proyecto](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#estructura-del-proyecto)
