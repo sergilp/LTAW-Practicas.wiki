@@ -6,6 +6,7 @@
 
   - [Introducción](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#introducci%C3%B3n)
   - [Documentación técnica](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#documentaci%C3%B3n-t%C3%A9cnica)
+  * [Tecnologías utilizadas](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#tecnolog%C3%ADas-utilizadas)
   - [Mejoras implementadas](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#mejoras-implementadas)
 - [Manual de usuario](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#manual-de-usuario)
   * [Puesta en marcha](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#puesta-en-marcha)
