@@ -10,6 +10,7 @@
 - [Documentación técnica](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#documentaci%C3%B3n-t%C3%A9cnica)
    * [Tecnologías utilizadas](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#tecnolog%C3%ADas-utilizadas)
    * [Estructura del proyecto](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#estructura-del-proyecto)
+- 
 - [Manual de usuario](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#manual-de-usuario)
    * [Puesta en marcha](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#puesta-en-marcha)
 - [Licencia](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#licencia)
@@ -33,19 +34,8 @@ Además, la URL a la que se. conectan los clientes deberá obtener la dirección
 
 - **Node.js**: Entorno de ejecución para el servidor.
 - **Express**: Framework web para crear el servidor y servir archivos estáticos.  
-   - Para **instalartelo** en tu carpeta de trabajo (local): 
-
-  ```bash
-  npm install express
-  ```
-
 - **Socket.IO**: Biblioteca para comunicaciones en tiempo real.
-   - Para **instalartelo** en tu carpeta de trabajo (local): 
-   
-   ```bash
-   npm install socket.io
-   ```
-
+- **Electron**: Permite crear aplicaciones de escritorio con interfaces gráficas usando las tecnologías web.
 - **HTML, CSS y JavaScript**: Para la interfaz del cliente.
 
 - **Estilo personalizado**: Diseño temático basado en el mundo de las criptomonedas.
@@ -69,6 +59,8 @@ Además, la URL a la que se. conectan los clientes deberá obtener la dirección
 |   └── chat.css           # Estilos tematizados en criptomonedas
 ```
 
+# Mejoras implementadas
+
 # Manual de usuario
 ## Puesta en marcha
 
@@ -76,8 +68,9 @@ Además, la URL a la que se. conectan los clientes deberá obtener la dirección
 2. Asegurarse de tener instalado en su dispositivo tanto [Virtual Studio Code](https://code.visualstudio.com/), como [Node.js](https://nodejs.org/en).
 3. Una vez todo en orden abrir la practica en VSCode y seguidamente desplegar una terminal:
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/Terminal.png)
-4. Instalar las dependencias _express_ y _socket.io_ como indica la [Documentación técnica](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#documentaci%C3%B3n-t%C3%A9cnica)
-5. Una vez abierta ingresamos el siguiente comando:
+4. Ejecutar en la terminal el siguiente comando, para instalar las dependencias necesarias para el correcto funcionamiento del programa:
+> ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/npm-install.png)
+5. Una vez instalado ingresamos el siguiente comando:
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/Ejecutar.png)
 6. Se nos abrirá el panel de administración. Debemos pegar la URL que nos indica en nuestro navegador. En el recuadro verde deberá ir **TU IP** propia
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/URL.png)
