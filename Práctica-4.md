@@ -46,12 +46,19 @@ Se pide realizar una aplicación Web de Chat, en el que múltiples usuarios pued
 
 ```csharp
 /P3-Chat-Web/
+├── main.js                # Proceso principal de Electron
+├── preload.js             # Comunicación segura entre render y main
+├── package.json
+├── package-lock.json  
 ├── server.js              # Lógica del servidor y WebSockets
+├── renderer/
+│   ├── index.html         # Interfaz gráfica de administración
+│   ├── index.css          # Estilos tematizados en criptomonedas
 ├── public/
 │   ├── chat.html          # Página principal del chat
 │   ├── client.js          # Lógica de cliente con Socket.IO
 │   ├── sound.mp3          # Sonido de notificación de mensaje nuevo
-|   └── style.css          # Estilos tematizados en criptomonedas
+|   └── chat.css           # Estilos tematizados en criptomonedas
 ```
 
 # Manual de usuario
