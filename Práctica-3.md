@@ -56,8 +56,6 @@ Se pide realizar una aplicación Web de Chat, en el que múltiples usuarios pued
 
 # Mejoras implementadas
 
-# 🔧 Mejoras Implementadas
-
 A continuación se enumeran las mejoras que se han añadido respecto a la funcionalidad básica del chat:
 
 - ✅ **Sonido al recibir mensajes**: Para mayor dinamismo y feedback del sistema.
