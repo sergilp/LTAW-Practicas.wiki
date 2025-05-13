@@ -71,7 +71,7 @@ Se pide realizar una aplicación Web de Chat, en el que múltiples usuarios pued
 4. Instalar las dependencias _express_ y _socket.io_ como indica la [Documentación técnica](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#documentaci%C3%B3n-t%C3%A9cnica)
 5. Una vez abierta ingresamos el siguiente comando:
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/Ejecutar.png)
-6. Se nos abrirá el panel de administración. Debemos pegar la URL que nos indica en nuestro navegador.
+6. Se nos abrirá el panel de administración. Debemos pegar la URL que nos indica en nuestro navegador. En el recuadro verde deberá ir **TU IP** propia
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/URL.png)
 6. Por último, abra su navegador e ingrese la siguiente dirección en la barra de búsqueda: _**http://localhost:8080/**_
 7. Ya puede disfrutar del chat en tiempo real 😁.
