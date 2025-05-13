@@ -35,9 +35,6 @@ Se pide realizar una aplicación Web de Chat, en el que múltiples usuarios pued
    npm install socket.io
    ```
 
-
-   Para instalartelo en tu carpeta de trabajo (local):
-
 - **HTML, CSS y JavaScript**: Para la interfaz del cliente.
 
 - **Estilo personalizado**: Diseño temático basado en el mundo de las criptomonedas.
