@@ -77,6 +77,7 @@ A continuación se enumeran las mejoras que se han añadido respecto a la funcio
 5. Una vez abierta ingresamos el siguiente comando:
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P3/wiki/Ejecutar.png)
 6. Por último, abra su navegador e ingrese la siguiente dirección en la barra de búsqueda: _**http://localhost:8080/**_
+7. Ya puede disfrutar del chat en tiempo real 😁.
+
 # Licencia
 ![](https://github.com/samuelb01/LTAW-Practicas/raw/259a7060da11a324dcbf14109d294891369e5fb4/P1/wiki/licencia_CC-By-SA.png)
-7. Ya puede disfrutar del chat en tiempo real 😁.
