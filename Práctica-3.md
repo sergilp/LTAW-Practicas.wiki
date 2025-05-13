@@ -56,7 +56,25 @@ Se pide realizar una aplicación Web de Chat, en el que múltiples usuarios pued
 
 # Mejoras implementadas
 
+# 🔧 Mejoras Implementadas
+
+A continuación se enumeran las mejoras que se han añadido respecto a la funcionalidad básica del chat:
+
+- ✅ **Sonido al recibir mensajes**: Para mayor dinamismo y feedback del sistema.
+- ✅ **Nicknames personalizados**: Cada usuario puede identificarse por un nombre único.
+- ✅ **Notificación "usuario está escribiendo..."**: Mejora la interacción mostrando actividad.
+- ✅ **Visualización de usuarios conectados**: Los usuarios pueden ver cuántos están activos.
+- ✅ **Estilo visual ambientado en el mundo de las criptomonedas**: Colores oscuros, tipografía moderna y estética cripto.
+- ✅ **Mensajes del sistema diferenciados**: Claramente visibles para mejorar la comprensión de eventos.
+
+
 # Manual de usuario
 ## Puesta en marcha
+
+1. Descargar P1 de mi [repositorio](https://github.com/sergilp/LTAW-Practicas).
+2. Asegurarse de tener instalado en su dispositivo tanto [Virtual Studio Code](https://code.visualstudio.com/), como [Node.js](https://nodejs.org/en).
+3. Una vez todo en orden abrir la practica en VSCode y seguidamente desplegar una terminal:
+> ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P1/wiki/Terminal.png)
+
 # Licencia
 ![](https://github.com/samuelb01/LTAW-Practicas/raw/259a7060da11a324dcbf14109d294891369e5fb4/P1/wiki/licencia_CC-By-SA.png)
