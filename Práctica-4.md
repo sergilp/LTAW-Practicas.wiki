@@ -10,7 +10,7 @@
 - [Documentación técnica](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#documentaci%C3%B3n-t%C3%A9cnica)
    * [Tecnologías utilizadas](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#tecnolog%C3%ADas-utilizadas)
    * [Estructura del proyecto](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#estructura-del-proyecto)
-- 
+- [Importante](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#importante)
 - [Mejoras implementadas](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#mejoras-implementadas)
 - [Manual de usuario](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#manual-de-usuario)
    * [Puesta en marcha](https://github.com/sergilp/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#puesta-en-marcha)
@@ -60,6 +60,28 @@ Además, la URL a la que se. conectan los clientes deberá obtener la dirección
 |   └── chat.css           # Estilos tematizados en criptomonedas
 ```
 # Importante
+
+Es muy importante tener el siguiente archivo, **package.json**:
+
+```javascript
+    {
+      "name": "electron-chat-app",
+      "version": "1.0.0",
+      "main": "main.js",
+      "scripts": {
+        "start": "electron ."
+      },
+      "dependencies": {
+         "express": "^4.18.2",
+         "socket.io": "^4.7.2"
+      },
+      "devDependencies": {
+        "electron": "^27.1.0"
+      }
+}
+```
+Debido a que actúa como el núcelo del proyecto. Define su nombre, versión, descripción y el punto de entrada de la aplicación. Además, gestiona todas las dependencias necesarias para que funcione correctamente.
+
 # Mejoras implementadas
 
 # Manual de usuario
