@@ -93,7 +93,7 @@ Debido a que actúa como el núcelo del proyecto. Define su nombre, versión, de
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/Terminal.png)
 4. Ejecutar en la terminal el siguiente comando, para instalar las dependencias necesarias, ubicadas en _package.json_, para el correcto funcionamiento del programa:
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/npm-install.png)
-5. Una vez instalado ingresamos el siguiente comando:
+5. Una vez instaladas ingresamos el siguiente comando:
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/Ejecutar.png)
 6. Se nos abrirá el panel de administración. Debemos pegar la URL que nos indica en nuestro navegador. En el recuadro verde deberá ir **TU IP** propia
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/URL.png)
