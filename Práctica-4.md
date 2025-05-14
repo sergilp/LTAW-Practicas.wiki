@@ -91,7 +91,7 @@ Debido a que actúa como el núcelo del proyecto. Define su nombre, versión, de
 2. Asegurarse de tener instalado en su dispositivo tanto [Virtual Studio Code](https://code.visualstudio.com/), como [Node.js](https://nodejs.org/en).
 3. Una vez todo en orden abrir la practica en VSCode y seguidamente desplegar una terminal:
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/Terminal.png)
-4. Ejecutar en la terminal el siguiente comando, para instalar las dependencias necesarias para el correcto funcionamiento del programa:
+4. Ejecutar en la terminal el siguiente comando, para instalar las dependencias necesarias, ubicadas en _package.json_, para el correcto funcionamiento del programa:
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/npm-install.png)
 5. Una vez instalado ingresamos el siguiente comando:
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/Ejecutar.png)
