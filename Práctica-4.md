@@ -97,8 +97,7 @@ Debido a que actúa como el núcelo del proyecto. Define su nombre, versión, de
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/Ejecutar.png)
 6. Se nos abrirá el panel de administración. Debemos pegar la URL que nos indica en nuestro navegador. En el recuadro verde deberá ir **TU IP** propia
 > ![](https://github.com/sergilp/LTAW-Practicas/blob/main/P4/wiki/URL.png)
-6. Por último, abra su navegador e ingrese la siguiente dirección en la barra de búsqueda: _**http://localhost:8080/**_
-7. Ya puede disfrutar de su aplicación de chat en tiempo real mediante Electron😁.
+7. Ya puedes disfrutar de tu aplicación de chat en tiempo real mediante Electron😁.
 
 # Licencia
 ![](https://github.com/samuelb01/LTAW-Practicas/raw/259a7060da11a324dcbf14109d294891369e5fb4/P1/wiki/licencia_CC-By-SA.png)
