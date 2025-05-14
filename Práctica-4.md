@@ -81,6 +81,8 @@ Es muy importante tener el siguiente archivo, **package.json**:
 Debido a que actúa como el núcelo del proyecto. Define su nombre, versión, descripción y el punto de entrada de la aplicación. Además, gestiona todas las dependencias necesarias para que funcione correctamente.
 
 # Mejoras implementadas
+  - He añadido un index.css, para el panel de administración, ambientado en el mundo de las cryptos, como está ambientado también el chat.css. 
+  - Dentro del index.css, el botón para enviar un mensaje del administrador tiene una animación que al pasar el cursor por encima, se eleva ligeramnte y va acompañado de un emoticono.
 
 # Manual de usuario
 ## Puesta en marcha
